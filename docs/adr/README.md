@@ -18,4 +18,5 @@ Up: [../../README.md](../../README.md). Why the kit looks like this. Sending a c
 | [ADR-0012](ADR-0012-consumer-proven-references.md) | Consumer-proven references stay optional | Accepted, amended by ADR-0013 |
 | [ADR-0013](ADR-0013-session-defaults-after-consumer-references.md) | Session defaults after the consumer references | Accepted |
 | [ADR-0014](ADR-0014-lean-core-and-shipping-scope.md) | Lean core, shipping scope, and checks over prose | Accepted |
+| [ADR-0015](ADR-0015-lean-session-context.md) | Lean session context | Accepted |
 

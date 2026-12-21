@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21
+
+### Changed
+
+- Session defaults now keep per-step context lean ([ADR-0015](docs/adr/ADR-0015-lean-session-context.md)): one slice per chat with a stopping point, read a path once, screenshots only for visual changes, no unrequested server restarts or follow-up turns, lighter reasoning for routine edits
+- Always-on rules stay the constitution. Domain guidance uses a glob or a description. Workspace MCP servers and plugins are only those the repo calls
+- Adoption inventories unused always-on rules and tool servers and turns them off. The `AGENTS.md` template carries the short form
+
 ## 2026-10-21
 
 ### Changed

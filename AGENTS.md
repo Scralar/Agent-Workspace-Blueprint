@@ -30,7 +30,7 @@ Work on `main`. Commit each verified unit without being asked. Push or open a PR
 
 ## Rules for kit text
 
-- Lean: a new rule needs a reason a later agent would otherwise get wrong. Prefer a template script with a test over a paragraph.
+- Lean: a new rule needs a reason a later agent would otherwise get wrong. Prefer a template script with a test over a paragraph. Domain guidance does not go in this file; add a read-when row.
 - One home per idea; link, do not restate.
 - British English, no em or en dashes (the checks enforce both).
 - No secrets, personal preferences, private repo names, account ids or IPs. Consumer lessons appear as one-line "Why" notes without identifiers.
