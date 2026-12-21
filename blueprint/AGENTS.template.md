@@ -32,6 +32,12 @@ Branches: {model from core/branches.md}. Commit each verified unit without being
 
 Secrets live in {gitignored `.env`}; `.env.example` holds names only. Nothing secret is baked into a build. Protected paths: {list}.
 
+## Context
+
+This file stays short (about 60 lines). Domain rules use a glob or a description, not always-on. Enable only the MCP servers and plugins this repo calls.
+
+One slice per chat, with a stopping point. Read a path once unless it changed. Screenshots only for a visual change or when asked. Do not restart servers or open a follow-up turn unless this task needs it.
+
 ## Always / Ask first / Never
 
 - Always: definition of done (`{link to done list}`); one home per fact; British English; no em dashes.

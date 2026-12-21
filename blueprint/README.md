@@ -32,7 +32,7 @@ Tiny repo (a script pack, a plugin)? Steps 1, 3, 5 and 6 only, and keep `AGENTS.
 | [core/upkeep.md](core/upkeep.md) | Monthly check that the rules still match practice |
 | [shipping/release.md](shipping/release.md) | The project ships builds or deploys |
 | [shipping/user-facing.md](shipping/user-facing.md) | The project has end users: wording, errors, user guide, first-run tour |
-| [reference/cursor.md](reference/cursor.md) | Cursor rule types, the injected git rule, skills, MCP, hooks |
+| [reference/cursor.md](reference/cursor.md) | Rule types, lean always-on text, skills, MCP, hooks |
 | [reference/adr.md](reference/adr.md) | Deciding whether to write an ADR, and the template |
 | [reference/adopt.md](reference/adopt.md) | The repo already exists |
 | [reference/locale-en-gb.md](reference/locale-en-gb.md) | Spelling and punctuation |

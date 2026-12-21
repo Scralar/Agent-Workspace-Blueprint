@@ -20,6 +20,7 @@ Up: [../README.md](../README.md). Put a pointer to this file in the always-on co
 - No cloud or background agents unless the owner asks for one in the current message.
 - Paid API calls in tests and evals are capped by default, and the cap is written next to the command. Live paid calls never run in Verify or CI.
 - Do only what was asked when usage budgets are tight. Say what you skipped.
+- Match reasoning depth to the slice. A local edit uses the lighter setting the harness offers. Save the deepest setting for design, security review or a bug that has already failed once. The kit names no model.
 - Credentials are typed by the owner into the tool that needs them. Never ask for a password in chat, never echo one back, never read a credential file to work around a block.
 - Cloud consoles and production systems: ask first, read-only first, least privilege.
 
@@ -40,4 +41,14 @@ For behaviour with clear inputs and outputs, write the test, run it and see it f
 
 Start: read `AGENTS.md`, the Imminent backlog, `git status` and the last few commits. Before changing anything shared, check for other agents' uncommitted work and do not touch it. Stage only your own paths.
 
-End: run the [definition of done](done.md). Suggest a new chat when the task changes or the thread is long: state should live in files (plans, backlog, ADRs), not in the chat.
+**One slice per chat.** A broad prompt still gets one slice and a written stopping point (the check that proves this slice). When that check passes, stop. Do not start the next slice, and do not open a follow-up turn, unless the owner asked for it in this chat. Batch small wording or config tweaks into that same slice.
+
+**Read a path once.** Re-read only the lines that changed, or when something else may have edited the file since. Search for a symbol instead of reloading a whole file to confirm it.
+
+**Evidence matches the change.** Screenshots and large page snapshots are for a visual change, or when the owner asked to see the UI. Everything else is tested with the scoped Verify command.
+
+**Leave running processes alone.** Do not restart a dev server, watcher or desktop app unless the task needs a restart or the process is dead. Do not schedule a later turn to poll status.
+
+End: run the [definition of done](done.md). When the task changes or the thread is long, write state to files (plans, backlog, ADRs) and start a new chat. Do not carry the old thread forward to save re-reading.
+
+Why: long consumer sessions re-sent a large preamble on every step, re-read the same files, and opened extra turns only to restart a server. Quality came from the checks, not from the extra steps.

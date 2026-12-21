@@ -15,7 +15,7 @@ Add a recurring item to `docs/TODO.md`. Then:
 1. Re-read `AGENTS.md` and every always-on rule against the last month of merged PRs and the owner's recent corrections. Fix what no longer matches: branch names, Verify commands, release steps.
 2. Archive finished plans; keep at most 3 active.
 3. Prune the backlog (Imminent about 5 items, open about 25) and memory bullets (about 12 per section).
-4. Review the tooling note: drop tools unused for a month; check that each remaining one is still maintained.
+4. Review the tooling note and the enabled MCP servers and plugins: drop anything unused for a month; check that each remaining one is still maintained. Confirm domain rules are not `alwaysApply`.
 5. Run the docs checks (links, en-GB, punctuation) and fix failures.
 6. Note any lesson that would help other projects as blueprint feedback for Ethan in your reply. Do not edit the blueprint.
 
